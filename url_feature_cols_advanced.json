@@ -1,0 +1,14 @@
+[
+  "lex_len",
+  "lex_host_len",
+  "lex_path_len",
+  "lex_query_len",
+  "lex_digit_count",
+  "lex_dash_count",
+  "lex_dot_count",
+  "lex_at_count",
+  "lex_has_at",
+  "lex_has_ip",
+  "lex_suspicious_terms",
+  "lex_entropy"
+]
